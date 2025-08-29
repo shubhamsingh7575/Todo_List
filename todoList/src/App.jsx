@@ -1,0 +1,20 @@
+import TodoList from "./TodoList";
+
+
+import { useState } from 'react'
+import "./App.css";
+
+
+function App() {
+
+
+  return (
+    <>
+      
+      <TodoList/>
+    
+    </>
+  )
+}
+
+export default App
